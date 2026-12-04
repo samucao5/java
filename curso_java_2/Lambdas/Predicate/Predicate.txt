@@ -1,0 +1,8 @@
+1. Predicate — Verificar uma condição
+Objetivo: testar se uma informação atende a determinada condição.
+- Recebe um valor.
+- Analisa esse valor.
+- Retorna verdadeiro ou falso (true ou false).
+Exemplo prático: verificar se um produto está abaixo de R$ 100,00 ou se uma pessoa é maior de idade.
+
+Palavra-chave: condição.
