@@ -1,0 +1,8 @@
+3. Consumer — Consumir informações
+Objetivo: receber uma informação e executar uma ação, sem devolver um resultado.
+- Recebe um valor.
+- Executa uma operação.
+- Não retorna nenhum resultado.
+Exemplo prático: receber um produto e exibir suas informações na tela ou registrar uma mensagem no sistema.
+
+Palavra-chave: ação.
