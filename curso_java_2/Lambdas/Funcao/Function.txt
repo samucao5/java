@@ -1,0 +1,8 @@
+2. Function — Transformar informações
+Objetivo: receber uma informação e transformá-la em outra.
+- Recebe um valor.
+- Realiza uma operação.
+- Retorna um resultado, que pode ser de outro tipo.
+Exemplo prático: receber o nome de um cliente e retornar o nome em letras maiúsculas ou receber um preço e retornar o valor com desconto aplicado.
+
+Palavra-chave: transformação.
