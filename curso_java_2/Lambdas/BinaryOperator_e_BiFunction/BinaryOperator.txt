@@ -1,0 +1,8 @@
+6. BinaryOperator — Operação entre dois valores
+Objetivo: receber dois valores do mesmo tipo, realizar uma operação e retornar um resultado também desse tipo.
+- Recebe dois parâmetros.
+- Realiza uma operação entre eles.
+- Retorna um resultado do mesmo tipo.
+Exemplo prático: somar dois números, comparar dois valores ou encontrar o maior entre dois números.
+
+Palavra-chave: operação entre dois valores.

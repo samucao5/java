@@ -1,0 +1,13 @@
+7. BiFunction — Transformar informações com dois parâmetros
+Objetivo: receber dois valores, realizar uma operação e retornar um resultado, que pode ser de um tipo diferente dos valores recebidos.
+- Recebe dois parâmetros.
+- Executa uma operação utilizando os dois valores.
+- Retorna um resultado.
+Exemplo prático: receber o nome e a idade de uma pessoa e retornar uma descrição com essas informações; receber o preço e a quantidade de um produto e calcular o valor total.
+
+Palavra-chave: transformação com dois parâmetros.
+
+Diferença entre Function e BiFunction:
+- Function: recebe um parâmetro e retorna um resultado.
+- BiFunction: recebe dois parâmetros e retorna um resultado.
+Observação: diferentemente da BinaryOperator, a BiFunction não exige que os parâmetros e o resultado sejam do mesmo tipo.
