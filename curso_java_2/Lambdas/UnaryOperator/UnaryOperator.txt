@@ -1,0 +1,8 @@
+5. UnaryOperator — Operação sobre um único valor
+Objetivo: receber um valor, modificá-lo e retornar outro valor do mesmo tipo.
+- Recebe um parâmetro.
+- Realiza uma operação.
+- Retorna um resultado do mesmo tipo recebido.
+Exemplo prático: receber um número inteiro e dobrar seu valor ou receber um texto e convertê-lo para letras maiúsculas.
+
+Palavra-chave: modificação de um valor.
