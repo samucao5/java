@@ -1,0 +1,8 @@
+4. Supplier — Fornecer informações
+Objetivo: fornecer ou produzir um valor sem precisar receber uma informação como entrada.
+- Não recebe parâmetros.
+- Produz um resultado.
+- Pode gerar valores ou fornecer informações já existentes.
+Exemplo prático: fornecer a data atual, gerar um número aleatório ou criar um novo objeto.
+
+Palavra-chave: fornecimento.
